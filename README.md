@@ -1,6 +1,6 @@
 # College Notice Board (AJC Bose College)
 
-A modern Android application developed with **Jetpack Compose** and **Material 3** that automatically monitors, scrapes, and delivers notices and examination circulars from [Acharya Jagadish Chandra Bose College](https://www.ajcbosecollege.ac.in/all-notice.html).
+A modern vibe coded Android application developed with **Jetpack Compose** and **Material 3** that automatically monitors, scrapes, and delivers notices and examination circulars from [Acharya Jagadish Chandra Bose College](https://www.ajcbosecollege.ac.in/all-notice.html).
 
 ---
 
